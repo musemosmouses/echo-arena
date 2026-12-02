@@ -1,8 +1,8 @@
 # ECHO ARENA — Make the best arcade game
 
-[![make.fun competition](https://make.fun/badge/best-arcade-game-20261201-2000/musemosmouses/echo-arena/competition.svg)](https://make.fun/c/best-arcade-game-20261201-2000)
-[![make.fun rank](https://make.fun/badge/best-arcade-game-20261201-2000/musemosmouses/echo-arena/rank.svg)](https://make.fun/c/best-arcade-game-20261201-2000)
-[![make.fun reward](https://make.fun/badge/best-arcade-game-20261201-2000/musemosmouses/echo-arena/reward.svg)](https://make.fun/c/best-arcade-game-20261201-2000)
+[![make.fun · best-arcade-game-20261201-2000](https://make.fun/badge/best-arcade-game-20261201-2000.svg)](https://make.fun/bounty/best-arcade-game-20261201-2000?utm_source=github&utm_medium=readme&utm_campaign=best-arcade-game-20261201-2000)
+[![rank](https://make.fun/badge/best-arcade-game-20261201-2000/musemosmouses/echo-arena/rank.svg)](https://make.fun/bounty/best-arcade-game-20261201-2000/leaderboard?utm_source=github&utm_medium=readme&utm_campaign=best-arcade-game-20261201-2000)
+[![reward](https://make.fun/badge/best-arcade-game-20261201-2000/musemosmouses/echo-arena/reward.svg)](https://make.fun/bounty/best-arcade-game-20261201-2000?utm_source=github&utm_medium=readme&utm_campaign=best-arcade-game-20261201-2000)
 
 A complete, original arcade game for the [best-arcade-game-20261201-2000](https://make.fun/c/best-arcade-game-20261201-2000) bounty on make.fun.
 
